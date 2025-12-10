@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Resume — Home</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="assets/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Nishitha P P</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <button id="themeToggle" class="btn small">Toggle Theme</button>
+      </nav>
+      <button class="hamburger" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <section class="profile-card">
+      <img src="assets/profile.jpg" alt="Profile photo" class="avatar">
+      <h1>Nishitha P P</h1>
+      <p class="role">BE Graduate • Aspiring Web Developer</p>
+
+      <div class="contact">
+        <p><strong>Email:</strong> <a href="mailto:you@example.com">you@example.com</a></p>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+        <p><strong>Location:</strong> India</p>
+      </div>
+
+      <div class="actions">
+        <a class="btn" href="resume.html">View Resume</a>
+        <a class="btn ghost" href="biodata.html">View Bio-data</a>
+      </div>
+    </section>
+
+    <section class="summary">
+      <h2>Professional Summary</h2>
+      <p>Enthusiastic web developer with hands-on experience in HTML, CSS, JavaScript and building responsive websites. Passionate about clean UI, accessible design and performance.</p>
+
+      <h3>Skills</h3>
+      <ul class="skills">
+        <li>HTML5 & Semantic Markup</li>
+        <li>Responsive CSS (Flexbox & Grid)</li>
+        <li>JavaScript & jQuery</li>
+        <li>Basic PHP & hosting</li>
+        <li>Git & GitHub</li>
+      </ul>
+
+      <h3>Projects (quick links)</h3>
+      <ul>
+        <li><a href="#">Portfolio site — React (demo)</a></li>
+        <li><a href="#">Online Registration Form (PHP)</a></li>
+      </ul>
+
+      <h3>Quick Interactions</h3>
+      <p>
+        <button id="showModal" class="btn">Show Short Bio</button>
+        <button id="scrollResume" class="btn ghost">Jump to Resume</button>
+      </p>
+
+      <div id="bioModal" class="modal" aria-hidden="true">
+        <div class="modal-content">
+          <button class="modal-close" aria-label="Close">✕</button>
+          <h4>Short Bio</h4>
+          <p>I enjoy building small, useful web apps and learning new web technologies. Nature lover & overthinker. 😊</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Nishitha P P — Built with HTML, CSS & JS</p>
+    </div>
+  </footer>
+</body>
+</html>
